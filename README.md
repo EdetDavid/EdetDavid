@@ -71,6 +71,7 @@ I enjoy translating complex business requirements into simple, reliable, and sec
 
 ### 🔹 Thrive Holdings Limited  
 🌐 https://www.thrivenig.com  
+🌐 https://www.travels.thrivenig.com  
 
 - Developed and maintained internal software solutions for insurance workflows  
 - Built backend services to automate and streamline business operations  
