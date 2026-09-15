@@ -46,12 +46,12 @@ I enjoy translating complex business requirements into simple, reliable, and sec
 
 ### Core Languages
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,cs" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,cs,dart" />
 </p>
 
-### Frontend Frameworks
+### Frontend & Mobile Frameworks
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,vite,angular" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,angular,flutter" />
 </p>
 
 ### Backend & Databases
