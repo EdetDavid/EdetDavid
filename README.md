@@ -92,7 +92,7 @@ I enjoy translating complex business requirements into simple, reliable, and sec
 ## 📜 Certifications
 
 <p align="center">
-  <a href="https://github.com/EdetDavid/EdetDavid/blob/main/Edet%20David%20Nsikak%20-%20Microsoft%20Backend-End%20Developer.pdf">
+  <a href="https://www.coursera.org/account/accomplishments/specialization/THYK5RKTV5MV">
     <img src="https://github.com/EdetDavid/EdetDavid/blob/main/Career%20Certificate.png" width="600"/>
   </a>
 </p>
