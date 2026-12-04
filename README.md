@@ -327,7 +327,15 @@ I enjoy translating complex business requirements into simple, reliable, scalabl
 
 ---
 
+Markdown
+
 ### 🎓 Foundations of Cybersecurity
+
+<p align="center">
+  <a href="https://www.coursera.org/account/accomplishments/verify/XPD7093YL21F">
+    <img src="https://github.com/EdetDavid/EdetDavid/blob/main/Cybersecurity.jpg" width="600" alt="Google Foundations of Cybersecurity Certificate"/>
+  </a>
+</p>
 
 <p align="center">
   <strong>Google | Coursera</strong><br/>
@@ -348,6 +356,9 @@ I enjoy translating complex business requirements into simple, reliable, scalabl
     <img src="https://img.shields.io/badge/Verify_Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white"/>
   </a>
 </p>
+
+---
+
 
 ---
 
