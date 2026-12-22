@@ -266,7 +266,10 @@ I work primarily with **C# and ASP.NET Core**, **Python and Django**, and **Node
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EdetDavid&theme=react-dark&hide_border=true" alt="GitHub Contribution Graph"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EdetDavid/EdetDavid/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/EdetDavid/EdetDavid/output/github-snake.svg" width="100%" alt="Animated snake tracing Edet David’s GitHub contributions" />
+  </picture>
 </p>
 
 ## 🤝 Let's Collaborate
