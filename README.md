@@ -68,7 +68,7 @@ I studied C# and .NET API development, database integration, authentication, per
 
 <p align="center">
   <a href="https://coursera.org/verify/professional-cert/THYK5RKTV5MV">
-    <img src="certificates/microsoft-backend.png" width="600" alt="Microsoft Back-End Developer Professional Certificate awarded to Edet David Nsikak" />
+    <img src="Career%20Certificate.png" width="600" alt="Microsoft Back-End Developer Professional Certificate awarded to Edet David Nsikak" />
   </a>
 </p>
 
@@ -80,7 +80,7 @@ I practised investigating security alerts, assessing vulnerabilities, and automa
 
 <p align="center">
   <a href="https://coursera.org/verify/professional-cert/SR0CYMKZEPTG">
-    <img src="certificates/google-cybersecurity.png" width="600" alt="Google Cybersecurity Professional Certificate awarded to Edet David Nsikak" />
+    <img src="google-cybersecurity.png" width="600" alt="Google Cybersecurity Professional Certificate awarded to Edet David Nsikak" />
   </a>
 </p>
 
@@ -92,7 +92,7 @@ I built a custom AI solution and used AI tools for research, data analysis, and 
 
 <p align="center">
   <a href="https://coursera.org/verify/professional-cert/B0O6YPHG2MYD">
-    <img src="certificates/google-ai.png" width="600" alt="Google AI Professional Certificate awarded to Edet David Nsikak" />
+    <img src="google-ai.png" width="600" alt="Google AI Professional Certificate awarded to Edet David Nsikak" />
   </a>
 </p>
 
@@ -104,7 +104,7 @@ The course covered Microsoft 365 tenant administration, identity and access mana
 
 <p align="center">
   <a href="https://coursera.org/verify/TDPPJW4T4F5S">
-    <img src="certificates/MS-102-Certificate.png" width="600" alt="MS-102: Microsoft 365 Administrator awarded to Edet David Nsikak" />
+    <img src="MS-102-Certificate.png" width="600" alt="MS-102: Microsoft 365 Administrator awarded to Edet David Nsikak" />
   </a>
 </p>
 
