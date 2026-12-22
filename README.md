@@ -1,453 +1,262 @@
-
 <h1 align="center">Hi 👋, I'm Edet David Nsikak</h1>
 
-<h3 align="center">
-🚀 Software Engineer | Backend Engineer | Full-Stack & Mobile Developer
-</h3>
+<h3 align="center">Senior Software Engineer · Backend Engineer</h3>
 
-<p align="center">
-C# | .NET | Python | Node.js | TypeScript | Cloud Computing
-</p>
+<p align="center">Lagos, Nigeria · C# · .NET · Python · Node.js · TypeScript · SQL</p>
 
-<p align="center">
-I design and build scalable, secure, and user-centric web and mobile applications that solve real-world problems.
-</p>
+I’ve spent **7 years** building software for fintech, insurance, travel, e-commerce, and education. I work mostly on backend services, from payment APIs to the permissions that determine who can publish and read campus announcements.
 
----
+At **Divaca Tech**, I own backend development for **Campus Update** on a team of nine developers. I also build web and mobile apps, review code, and mentor developers.
 
 ## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/david-edet-8b95b2380">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/EdetDavid">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://twitter.com/DavidEdet12345">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
   </a>
   <a href="https://wa.me/2349091347486">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
   <a href="mailto:davidedetnsikak@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://edetdavid.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-</p>
-
----
-
-## 🌟 About Me
-
-I am a **Software Engineer, Backend Engineer, and Full-Stack Developer** with **5+ years of professional experience** building and maintaining production-grade applications across web and mobile platforms.
-
-My professional experience spans fintech, insurance, travel technology, e-commerce, and enterprise software solutions.
-
-I specialise in:
-
-- Backend engineering and RESTful API development
-- Microservices and distributed systems
-- Scalable database design and optimisation
-- Cloud computing and application deployment
-- Authentication, authorisation, and application security
-- System design and software architecture
-- Cross-platform mobile application development
-- Automated testing and CI/CD pipelines
-- Clean, maintainable, and testable codebases
-- Developer mentoring and technical collaboration
-
-I enjoy translating complex business requirements into simple, reliable, scalable, and secure software solutions.
-
-- 🔭 Currently working as a **Backend Engineer / .NET Developer at Divaca Tech**
-- 🌱 Continuously developing my expertise in **Cloud Computing, DevOps, and System Architecture**
-- 👯 Open to collaborating on innovative software and open-source projects
-- 💬 Ask me about **C#, .NET, Python, Django, Node.js, REST APIs, and Databases**
-- 📍 Based in Nigeria
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Core Programming Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,python,javascript,typescript,dart" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-### 🎨 Frontend & Mobile Frameworks
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,vite,angular,flutter,tailwind" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-</p>
-
-### ⚙️ Backend Frameworks & APIs
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,django,nodejs,express" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-</p>
-
-### 🗄️ Databases & Caching
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
-</p>
-
-### ☁️ Cloud Computing & DevOps
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,githubactions,vercel" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Amazon_SQS-FF4F8B?style=for-the-badge&logo=amazonsqs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_Cloud_Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white"/>
-</p>
-
-### 🏗️ Software Architecture & Engineering
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Clean_Architecture-1565C0?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SOLID_Principles-512BD4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Microservices-009688?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Distributed_Systems-37474F?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/System_Design-FF6F00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Horizontal_Scaling-2E7D32?style=for-the-badge"/>
-</p>
-
-### 🔐 Enterprise IT & Security
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-263238?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Identity_and_Access_Management-512BD4?style=for-the-badge"/>
-</p>
-
-### 🧪 Testing & Development Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,jest" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Unit_Testing-2E7D32?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Integration_Testing-1565C0?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Agile_Scrum-0052CC?style=for-the-badge"/>
-</p>
-
-### 🔗 Third-Party Integrations
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Paystack-00C3F7?style=for-the-badge&logo=paystack&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Duffel_API-6844D5?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Backblaze_B2-E21E29?style=for-the-badge&logo=backblaze&logoColor=white"/>
 </p>
 
 ---
 
 ## 📂 Featured Projects
 
-### 🔹 Campus Update — Divaca Tech
+### Campus Update · Divaca Tech
 
-**Technologies:** C#, ASP.NET Core, PostgreSQL, JWT, Firebase, Paystack, Backblaze B2
+Students and staff use Campus Update to follow campus news and events and keep track of exams and registration dates.
 
-- Own backend development within a team of nine developers
-- Design and implement scalable RESTful APIs
-- Implement horizontal scaling to support institution onboarding
-- Build secure authentication and refresh token mechanisms
-- Implement role-based access controls
-- Integrate payment, notification, and cloud storage services
-- Document API contracts for frontend and mobile developers
+I built the REST APIs with **C#, ASP.NET Core, and PostgreSQL**. I implemented horizontal scaling for institution onboarding, JWT authentication with refresh tokens, and role-based access. I also integrated Paystack, Firebase, and Backblaze B2 and documented the APIs for the mobile team.
 
----
+[Google Play](https://play.google.com/store/apps/details?id=com.divacatech.campus_update) · [App Store](https://apps.apple.com/us/app/campus-update/id6841715994)
 
-### 🔹 Thrive Holdings Limited
+### [HR Intranet & Document Management](https://novaintranet.vercel.app)
 
-🌐 https://www.thrivenig.com  
-🌐 https://www.insurance.thrivenig.com  
-🌐 https://www.travels.thrivenig.com  
+I built a **React** intranet where employees manage documents and folders. The **Django REST Framework** APIs use PostgreSQL and enforce role-based access to files.
 
-- Developed five internal business applications to reduce manual processes
-- Built and maintained three corporate websites
-- Developed backend services to automate insurance and travel workflows
-- Provided technical support to approximately 30 employees
-- Collaborated with cross-functional teams to deliver reliable software solutions
+### [B2B Travel Search Platform](https://online-booking-tool.vercel.app)
 
----
+I built account management and flight search in **Python and Django**, using the Duffel API for flight offers, PostgreSQL for account data, and Backblaze B2 for file storage.
 
-### 🔹 HR Intranet & Document Management System
+### More work
 
-🌐 https://novaintranet.vercel.app
-
-**Technologies:** React.js, Django REST Framework, PostgreSQL, JWT
-
-- Developed an internal employee document management platform
-- Implemented secure document and folder management
-- Built RESTful APIs for file management
-- Implemented JWT authentication
-- Developed role-based employee permissions and access controls
-
----
-
-### 🔹 B2B Travel Search Platform
-
-🌐 https://online-booking-tool.vercel.app
-
-**Technologies:** Python, Django, PostgreSQL, Duffel API, Backblaze B2
-
-- Developed account management and flight search features
-- Integrated the Duffel API for flight search functionality
-- Integrated cloud-based file storage using Backblaze B2
-- Built backend services supporting corporate travel operations
-
----
-
-### 🔹 IT Inventory Management System
-
-**Technologies:** Node.js
-
-- Developed an internal IT inventory management application
-- Designed functionality to support technology asset management
-- Built software to improve internal inventory record-keeping
-
----
-
-### 🔹 Food Ordering Mobile Application
-
-**Technologies:** React Native
-
-- Developed a cross-platform food ordering application
-- Implemented checkout and online payment functionality
-- Integrated delivery tracking and push notifications
-- Developed mobile features to improve customer experience
-
----
-
-### 🔹 Personal Portfolio
-
-🌐 https://edetdavid.vercel.app
-
-- Responsive portfolio website showcasing projects, experience, and technical skills
-- Optimised for performance, accessibility, and SEO
-- Built using modern frontend development practices
-
----
+- **IT Inventory Management** — I built a Node.js application to track IT assets and keep inventory records up to date.
+- **Food Ordering** — I built a React Native app with checkout, online payments, delivery tracking, and push notifications.
+- **Thrive Group** — I built and maintained the websites for [Thrive Holdings](https://www.thrivenig.com/), [Thrive Insurance](https://www.insurance.thrivenig.com/), and [Thrive Travels](https://www.travels.thrivenig.com/).
+- **[Personal portfolio](https://edetdavid.vercel.app)** — I built my portfolio with React and Vite. It includes project previews, my CV, and links to verify my credentials.
 
 ## 📜 Certifications
 
-### 🎓 MS-102: Microsoft 365 Administrator
+### Microsoft Back-End Developer Professional Certificate
+
+Microsoft · October 2025 · 8 courses · [Verify on Coursera](https://coursera.org/verify/professional-cert/THYK5RKTV5MV)
+
+I studied C# and .NET API development, database integration, authentication, performance tuning, and DevOps.
 
 <p align="center">
-  <a href="https://www.coursera.org/account/accomplishments/verify/TDPPJW4T4F5S">
-    <img src="https://github.com/EdetDavid/EdetDavid/blob/main/MS-102-Certificate.png" width="600" alt="MS-102 Microsoft 365 Administrator Certificate"/>
+  <a href="https://coursera.org/verify/professional-cert/THYK5RKTV5MV">
+    <img src="certificates/microsoft-backend.png" width="600" alt="Microsoft Back-End Developer Professional Certificate awarded to Edet David Nsikak" />
   </a>
 </p>
 
-<p align="center">
-  <strong>Packt | Coursera</strong><br/>
-  📅 December 2, 2026
-</p>
+### Google Cybersecurity Professional Certificate
 
-**Course learning areas:**
+Google · December 22, 2026 · 9 courses · [Verify on Coursera](https://coursera.org/verify/professional-cert/SR0CYMKZEPTG)
 
-- Microsoft 365 administration and tenant management
-- Microsoft Entra ID and identity management
-- User, group, and access administration
-- Microsoft 365 security and threat protection
-- Microsoft Purview and compliance management
-- Cloud-based enterprise IT administration
+I practised investigating security alerts, assessing vulnerabilities, and automating security tasks with Python, Linux, and SQL.
 
 <p align="center">
-  <a href="https://www.coursera.org/account/accomplishments/verify/TDPPJW4T4F5S">
-    <img src="https://img.shields.io/badge/Verify_Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white"/>
+  <a href="https://coursera.org/verify/professional-cert/SR0CYMKZEPTG">
+    <img src="certificates/google-cybersecurity.png" width="600" alt="Google Cybersecurity Professional Certificate awarded to Edet David Nsikak" />
   </a>
 </p>
 
----
+### Google AI Professional Certificate
 
-### 🎓 Microsoft Back-End Developer Professional Certificate
+Google · December 21, 2026 · 8 courses · [Verify on Coursera](https://coursera.org/verify/professional-cert/B0O6YPHG2MYD)
+
+I built a custom AI solution and used AI tools for research, data analysis, and app development. I also practised evaluating model outputs.
 
 <p align="center">
-  <a href="https://www.coursera.org/account/accomplishments/specialization/THYK5RKTV5MV">
-    <img src="https://github.com/EdetDavid/EdetDavid/blob/main/Career%20Certificate.png" width="600" alt="Microsoft Back-End Developer Professional Certificate"/>
+  <a href="https://coursera.org/verify/professional-cert/B0O6YPHG2MYD">
+    <img src="certificates/google-ai.png" width="600" alt="Google AI Professional Certificate awarded to Edet David Nsikak" />
   </a>
 </p>
 
-<p align="center">
-  <strong>Microsoft | Coursera</strong><br/>
-  📅 October 2025
-</p>
+### MS-102: Microsoft 365 Administrator
 
-**This certification validates expertise in:**
+Packt · December 2, 2026 · Course certificate · [Verify on Coursera](https://coursera.org/verify/TDPPJW4T4F5S)
 
-- RESTful API design and optimisation
-- Relational database management
-- Authentication, authorisation, and security best practices
-- Application performance and scalability
-- Advanced C# and .NET development
-- Effective use of Microsoft Copilot
-- Backend software engineering practices
+The course covered Microsoft 365 tenant administration, identity and access management with Microsoft Entra ID, threat protection, and compliance with Microsoft Purview.
 
 <p align="center">
-  <a href="https://www.coursera.org/account/accomplishments/specialization/THYK5RKTV5MV">
-    <img src="https://img.shields.io/badge/Verify_Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white"/>
+  <a href="https://coursera.org/verify/TDPPJW4T4F5S">
+    <img src="certificates/MS-102-Certificate.png" width="600" alt="MS-102: Microsoft 365 Administrator awarded to Edet David Nsikak" />
   </a>
 </p>
-
----
-
-Markdown
-
-### 🎓 Foundations of Cybersecurity
-
-<p align="center">
-  <a href="https://www.coursera.org/account/accomplishments/verify/XPD7093YL21F">
-    <img src="https://github.com/EdetDavid/EdetDavid/blob/main/Cybersecurity.jpg" width="600" alt="Google Foundations of Cybersecurity Certificate"/>
-  </a>
-</p>
-
-<p align="center">
-  <strong>Google | Coursera</strong><br/>
-  📅 May 2025
-</p>
-
-**Key learning areas:**
-
-- Cybersecurity principles and best practices
-- Information security fundamentals
-- Common cybersecurity threats and vulnerabilities
-- Security risk management
-- Security controls and frameworks
-- Professional ethics in cybersecurity
-
-<p align="center">
-  <a href="https://www.coursera.org/account/accomplishments/verify/XPD7093YL21F">
-    <img src="https://img.shields.io/badge/Verify_Certificate-0056D2?style=for-the-badge&logo=coursera&logoColor=white"/>
-  </a>
-</p>
-
----
-
-
----
 
 ## 💼 Professional Experience
 
-### 🚀 Divaca Tech
+**Divaca Tech · Backend Engineer / .NET Developer**<br/>
+September 2026 – Present · Remote
 
-**Backend Engineer / .NET Developer**  
-📅 September 2026 – Present  
-📍 Remote
+I design and maintain the services behind Campus Update and work with the mobile team to define API contracts for new features.
 
-- Own backend development for Campus Update within a team of nine developers
-- Design and develop C# and ASP.NET Core REST APIs backed by PostgreSQL
-- Implement horizontal scaling to support institution onboarding
-- Build JWT authentication, refresh tokens, and role-based access controls
-- Integrate Paystack, Firebase, and Backblaze B2
-- Document API contracts and collaborate with cross-functional development teams
+**Thrive Insurance Brokers Limited · IT Support Officer / Web Developer**<br/>
+May 2024 – August 2026 · Lagos, Nigeria
 
----
+I developed five internal applications to reduce manual work, maintained three corporate websites, and provided technical support to 30 employees.
 
-### 🏢 Thrive Insurance Brokers Limited
+**Techroom · Backend Developer**<br/>
+March 2020 – February 2024 · Uyo, Nigeria
 
-**IT Support Officer / Web Developer**  
-📅 May 2024 – August 2026  
-📍 Lagos, Nigeria
+I developed three fintech and e-commerce applications serving over 100 users. I built Django APIs for fund transfers and payments, implemented account verification and transaction reporting, and mentored developers.
 
-- Developed five internal business applications to reduce manual work
-- Built and maintained three corporate websites for the Thrive group
-- Provided IT support to approximately 30 employees
-- Resolved application, system, and network-related issues
-- Supported business process automation and digital transformation initiatives
+**Techroom · Mobile Application Developer**<br/>
+August 2020 – February 2024 · Uyo, Nigeria · Concurrent with my backend role
 
----
+I worked on the React Native food-ordering app, connecting checkout, payments, and delivery tracking to backend services.
 
-### 💻 Techroom
+**NIIT Technologies Limited Nigeria · Software Engineering Intern**<br/>
+October 2017 – September 2018 · Nigeria
 
-**Backend Developer**  
-📅 March 2020 – February 2024  
-📍 Uyo, Nigeria
-
-- Developed three applications serving over 100 users across fintech and e-commerce
-- Built Python and Django REST APIs for fund transfers and payment integrations
-- Implemented transaction reporting, account verification, and order processing
-- Improved application performance and processing workflows
-- Mentored developers and collaborated with frontend engineers
-
----
-
-### 📱 Techroom
-
-**Mobile Application Developer — React Native**  
-📅 August 2020 – February 2024  
-📍 Uyo, Nigeria
-
-- Developed a food ordering mobile application
-- Implemented checkout and online payment features
-- Integrated delivery tracking and push notifications
-- Collaborated with backend developers to deliver mobile application features
-
----
-
-### 🖥️ NIIT Technologies Limited Nigeria
-
-**Software Engineering Intern**  
-📅 October 2017 – September 2018  
-📍 Nigeria
-
-- Supported software application development
-- Assisted with software troubleshooting
-- Gained practical experience in software engineering
-
----
+I supported application development and helped troubleshoot software issues.
 
 ## 🎓 Education
 
-### University of Uyo, Nigeria
+**University of Uyo, Nigeria** · B.Sc. Computer Science · Second Class Upper Honours<br/>
+November 2018 – November 2023
 
-**Bachelor of Science (B.Sc.) in Computer Science**
+## 🛠️ Tech Stack
 
-🎓 Second Class Upper Honours  
-📅 November 2018 – November 2023
+I work primarily with **C# and ASP.NET Core**, **Python and Django**, and **Node.js and TypeScript**. I use PostgreSQL, SQL Server, and Redis for storage and caching, and RabbitMQ and Amazon SQS for messaging.
 
----
+<details>
+<summary>View my full toolkit</summary>
+
+### 💻 Core Programming Languages
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,python,javascript,typescript,dart" alt="cs, python, javascript, typescript, dart" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
+
+### 🎨 Frontend & Mobile Frameworks
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite,angular,flutter,tailwind" alt="html, css, react, vite, angular, flutter, tailwind" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white" alt="Blazor" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
+
+### ⚙️ Backend Frameworks & APIs
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dotnet,django,nodejs,express" alt="dotnet, django, nodejs, express" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/Django_REST_Framework-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework" />
+  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" alt="REST API" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+</p>
+
+### 🗄️ Databases & Caching
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgresql,mysql,mongodb,redis" alt="postgresql, mysql, mongodb, redis" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
+</p>
+
+### ☁️ Cloud Computing & DevOps
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,githubactions,vercel" alt="aws, azure, gcp, docker, githubactions, vercel" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" alt="Amazon EC2" />
+  <img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="Amazon S3" />
+  <img src="https://img.shields.io/badge/Amazon_SQS-FF4F8B?style=for-the-badge&logo=amazonsqs&logoColor=white" alt="Amazon SQS" />
+  <img src="https://img.shields.io/badge/Google_Cloud_Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Run" />
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
+  <img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+</p>
+
+### 🏗️ Software Architecture & Engineering
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Clean_Architecture-1565C0?style=for-the-badge" alt="Clean Architecture" />
+  <img src="https://img.shields.io/badge/SOLID_Principles-512BD4?style=for-the-badge" alt="SOLID Principles" />
+  <img src="https://img.shields.io/badge/Microservices-009688?style=for-the-badge" alt="Microservices" />
+  <img src="https://img.shields.io/badge/Distributed_Systems-37474F?style=for-the-badge" alt="Distributed Systems" />
+  <img src="https://img.shields.io/badge/System_Design-FF6F00?style=for-the-badge" alt="System Design" />
+  <img src="https://img.shields.io/badge/Horizontal_Scaling-2E7D32?style=for-the-badge" alt="Horizontal Scaling" />
+</p>
+
+### 🔐 Enterprise IT & Security
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge" alt="Microsoft 365" />
+  <img src="https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge" alt="Microsoft Entra ID" />
+  <img src="https://img.shields.io/badge/Cybersecurity-263238?style=for-the-badge" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/Identity_and_Access_Management-512BD4?style=for-the-badge" alt="Identity and Access Management" />
+</p>
+
+### 🧪 Testing & Development Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,jest" alt="git, github, vscode, visualstudio, postman, jest" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
+  <img src="https://img.shields.io/badge/Unit_Testing-2E7D32?style=for-the-badge" alt="Unit Testing" />
+  <img src="https://img.shields.io/badge/Integration_Testing-1565C0?style=for-the-badge" alt="Integration Testing" />
+  <img src="https://img.shields.io/badge/Agile_Scrum-0052CC?style=for-the-badge" alt="Agile Scrum" />
+</p>
+
+### 🔗 Third-Party Integrations
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Paystack-00C3F7?style=for-the-badge&logo=paystack&logoColor=white" alt="Paystack" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Duffel_API-6844D5?style=for-the-badge" alt="Duffel API" />
+  <img src="https://img.shields.io/badge/Backblaze_B2-E21E29?style=for-the-badge&logo=backblaze&logoColor=white" alt="Backblaze B2" />
+</p>
+
+</details>
 
 ## 📊 GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EdetDavid&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdetDavid&layout=compact&theme=radical&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=EdetDavid&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" height="180" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdetDavid&layout=compact&theme=radical&hide_border=true" height="180" alt="Most used languages" />
 </p>
 
 <p align="center">
@@ -460,55 +269,19 @@ Markdown
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=EdetDavid&theme=react-dark&hide_border=true" alt="GitHub Contribution Graph"/>
 </p>
 
-### 💻 Primary Programming Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,python,javascript,typescript" height="48"/>
-</p>
-
----
-
-## 🏆 Career Highlights
-
-- 💻 Over five years of professional software development experience
-- 🚀 Experience developing fintech, insurance, travel, and e-commerce applications
-- 🏢 Developed five internal business applications
-- 🌐 Built and maintained three corporate websites
-- 👥 Provided IT support to approximately 30 employees
-- 📱 Developed applications serving over 100 users
-- 🤝 Experience collaborating within a team of nine developers
-- 🎓 Microsoft Back-End Developer Professional Certificate
-- ☁️ MS-102: Microsoft 365 Administrator Course Certificate
-- 🔐 Google Foundations of Cybersecurity Course Certificate
-
----
-
-## 🎯 Goals & Aspirations
-
-- Advance my expertise in Cloud Computing and DevOps
-- Deepen my knowledge of distributed systems and software architecture
-- Build highly scalable and secure enterprise applications
-- Pursue advanced professional certifications
-- Contribute to impactful open-source projects
-- Build a scalable technology startup product
-- Mentor and support upcoming software developers
-- Leverage technology to solve real-world challenges across Africa and beyond
-
----
-
 ## 🤝 Let's Collaborate
 
-I am open to professional opportunities, software engineering collaborations, innovative projects, and meaningful conversations about technology.
+I’m open to backend engineering roles, open-source projects, and mentoring. I’m especially interested in distributed systems, cloud infrastructure, and building software for teams across Africa.
 
 <p align="center">
   <a href="mailto:davidedetnsikak@gmail.com">
-    <img src="https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Me" />
   </a>
   <a href="https://www.linkedin.com/in/david-edet-8b95b2380">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
   </a>
   <a href="https://edetdavid.vercel.app">
-    <img src="https://img.shields.io/badge/View_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/View_My_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="View My Portfolio" />
   </a>
 </p>
 
