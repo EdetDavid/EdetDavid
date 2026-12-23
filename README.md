@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Edet David Nsikak</h1>
 
-<h3 align="center">Senior Software Engineer · Backend Engineer</h3>
+<h3 align="center">Senior Backend Software Engineer · C# / .NET &amp; Python</h3>
 
-<p align="center">Lagos, Nigeria · C# · .NET · Python · Node.js · TypeScript · SQL</p>
+<p align="center">Lagos, Nigeria · ASP.NET Core · Django REST Framework · PostgreSQL</p>
 
-I’ve spent **7 years** building software for fintech, insurance, travel, e-commerce, and education. I work mostly on backend services, from payment APIs to the permissions that determine who can publish and read campus announcements.
+I have **7+ years of combined experience in software development and enterprise IT**, including my software engineering internship at NIIT. I specialise in **C# and ASP.NET Core** and **Python and Django**. I’ve built APIs for fund transfers, flight searches, and employee document management.
 
-At **Divaca Tech**, I own backend development for **Campus Update** on a team of nine developers. I also build web and mobile apps, review code, and mentor developers.
+At **Divaca Tech**, I own backend development for **Campus Update** on a team of nine developers. I also review code, mentor developers, and work with frontend and mobile engineers on API design.
 
 ## 🌐 Connect With Me
 
@@ -43,13 +43,13 @@ I built the REST APIs with **C#, ASP.NET Core, and PostgreSQL**. I implemented h
 
 [Google Play](https://play.google.com/store/apps/details?id=com.divacatech.campus_update) · [App Store](https://apps.apple.com/us/app/campus-update/id6841715994)
 
-### [HR Intranet & Document Management](https://novaintranet.vercel.app)
-
-I built a **React** intranet where employees manage documents and folders. The **Django REST Framework** APIs use PostgreSQL and enforce role-based access to files.
-
 ### [B2B Travel Search Platform](https://online-booking-tool.vercel.app)
 
 I built account management and flight search in **Python and Django**, using the Duffel API for flight offers, PostgreSQL for account data, and Backblaze B2 for file storage.
+
+### [HR Intranet & Document Management](https://novaintranet.vercel.app)
+
+I built a **React** intranet where employees manage documents and folders. The **Django REST Framework** APIs use PostgreSQL and enforce role-based access to files.
 
 ### More work
 
@@ -123,12 +123,10 @@ I developed five internal applications to reduce manual work, maintained three c
 **Techroom · Backend Developer**<br/>
 March 2020 – February 2024 · Uyo, Nigeria
 
-I developed three fintech and e-commerce applications serving over 100 users. I built Django APIs for fund transfers and payments, implemented account verification and transaction reporting, and mentored developers.
+I developed three fintech and e-commerce applications serving 100+ users. I built Django REST APIs for fund transfers, payments, transaction reporting, account verification, and order processing. I also improved transaction workflows and mentored developers.
 
-**Techroom · Mobile Application Developer**<br/>
-August 2020 – February 2024 · Uyo, Nigeria · Concurrent with my backend role
-
-I worked on the React Native food-ordering app, connecting checkout, payments, and delivery tracking to backend services.
+**Concurrent role · Mobile Application Developer** (August 2020 – February 2024)<br/>
+I built a React Native food-ordering app with online payments, checkout, delivery tracking, and push notifications.
 
 **NIIT Technologies Limited Nigeria · Software Engineering Intern**<br/>
 October 2017 – September 2018 · Nigeria
@@ -138,11 +136,15 @@ I supported application development and helped troubleshoot software issues.
 ## 🎓 Education
 
 **University of Uyo, Nigeria** · B.Sc. Computer Science · Second Class Upper Honours<br/>
-November 2018 – November 2023
+November 2023
 
 ## 🛠️ Tech Stack
 
-I work primarily with **C# and ASP.NET Core**, **Python and Django**, and **Node.js and TypeScript**. I use PostgreSQL, SQL Server, and Redis for storage and caching, and RabbitMQ and Amazon SQS for messaging.
+- **Backend** — C#, ASP.NET Core, EF Core, LINQ, Python, Django REST Framework, Node.js, Express, and TypeScript
+- **Data and messaging** — PostgreSQL, SQL Server, MySQL, MongoDB, Redis, RabbitMQ, and Amazon SQS
+- **Architecture and security** — REST APIs, microservices, distributed systems, horizontal scaling, JWT authentication, and role-based access control
+- **Cloud and delivery** — AWS, Azure, Docker, GitHub Actions, and CI/CD
+- **Testing** — Unit and integration tests with Pytest and Jest, plus API testing with Postman
 
 <details>
 <summary>View my full toolkit</summary>
